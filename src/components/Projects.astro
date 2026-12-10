@@ -1,6 +1,8 @@
 ---
 import { Image } from "astro:assets";
 import me from "../assets/me.jpeg";
+import digitalStorefrontPreview from "../assets/projects/digital-storefront-preview.png";
+import nisitSavingsPreview from "../assets/projects/nisit-savings-preview.png";
 ---
 
 <section id="projects" class="mb-8">
@@ -100,6 +102,62 @@ import me from "../assets/me.jpeg";
             </div>
             <div class="text-sm whitespace-nowrap text-zinc-500">2025 · Personal</div>
           </div>
+          <a
+            href="/projects/digital-storefront-preview.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View full screenshot of Digital Storefront"
+            class="mt-2.5 block overflow-hidden rounded-md border border-zinc-200 transition-all duration-300 hover:border-zinc-300 hover:shadow-md"
+          >
+            <Image
+              src={digitalStorefrontPreview}
+              alt="Digital Storefront web application preview showing hero banner and product category cards"
+              width={720}
+              layout="constrained"
+              class="aspect-[16/10] w-full object-cover object-top"
+            />
+          </a>
+        </div>
+        <div
+          class="block rounded-md border border-transparent p-3 py-2 transition-all duration-300"
+        >
+          <div class="fi justify-between">
+            <div class="flex-1 space-y-0">
+              <h3 class="text-bold">Student Group Savings</h3>
+              <p class="text-sm text-zinc-500">
+                Payment collection app for a university student group — PromptPay QR, bank-API
+                slip verification, admin panel with soft-void audit trail. ~200 students in
+                production.
+              </p>
+              <div>
+                <span class="tech-badge inline-block bg-sky-100 text-sky-800">Next.js</span>
+                <span class="tech-badge inline-block bg-emerald-100 text-emerald-800"
+                  >ElysiaJS</span
+                >
+                <span class="tech-badge inline-block bg-neutral-100 text-neutral-800"
+                  >Drizzle</span
+                >
+                <span class="tech-badge inline-block bg-indigo-100 text-indigo-800">Postgres</span
+                >
+              </div>
+            </div>
+            <div class="text-sm whitespace-nowrap text-zinc-500">2026 · Personal</div>
+          </div>
+          <a
+            href="/projects/nisit-savings-preview.png"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View full screenshot of Student Group Savings"
+            class="mt-2.5 block overflow-hidden rounded-md border border-zinc-200 transition-all duration-300 hover:border-zinc-300 hover:shadow-md"
+          >
+            <Image
+              src={nisitSavingsPreview}
+              alt="Student Group Savings web application preview showing payment summary metrics and collection status table"
+              width={720}
+              layout="constrained"
+              class="aspect-[16/10] w-full object-cover object-top"
+            />
+          </a>
         </div>
         <a
           href="https://github.com/pichxyaponn/claude-memory-hooks"
