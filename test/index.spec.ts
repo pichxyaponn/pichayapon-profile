@@ -6,6 +6,30 @@ test("meta is correct", async ({ page }) => {
   await expect(page).toHaveTitle("Pichayapon • pichxyaponn");
 });
 
+test("portrait photo keeps natural aspect ratio without vertical stretching", async ({
+  page
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/");
+
+  const portrait = page.locator('#projects img[alt="Pichayapon Chaipanha"]');
+  await expect(portrait).toBeVisible();
+
+  const naturalWidth = await portrait.evaluate(
+    (el: HTMLImageElement) => el.complete && el.naturalWidth
+  );
+  expect(naturalWidth).toBeGreaterThan(0);
+
+  const box = await portrait.boundingBox();
+  expect(box).not.toBeNull();
+  expect(box!.width).toBeGreaterThan(0);
+  expect(box!.height).toBeGreaterThan(0);
+
+  const renderedRatio = box!.height / box!.width;
+  expect(renderedRatio).toBeLessThan(1.35);
+  expect(renderedRatio).toBeGreaterThan(0.75);
+});
+
 test("project preview cards render cleanly with no dead external links", async ({
   page,
   request
