@@ -1,0 +1,78 @@
+---
+const documents = [
+  {
+    title: "Curriculum vitae",
+    description: "Full academic and professional background",
+    files: [
+      { language: "English", href: "/documents/pichayapon-chaipanha-cv-en.pdf" },
+      { language: "ภาษาไทย", href: "/documents/pichayapon-chaipanha-cv-th.pdf" }
+    ]
+  },
+  {
+    title: "Backend & Infrastructure",
+    description: "Backend engineering, payments, and infrastructure",
+    files: [
+      {
+        language: "English",
+        href: "/documents/pichayapon-chaipanha-resume-backend-infrastructure-en.pdf"
+      },
+      {
+        language: "ภาษาไทย",
+        href: "/documents/pichayapon-chaipanha-resume-backend-infrastructure-th.pdf"
+      }
+    ]
+  },
+  {
+    title: "Full-Stack & Agentic",
+    description: "Full-stack development and AI agent tooling",
+    files: [
+      {
+        language: "English",
+        href: "/documents/pichayapon-chaipanha-resume-full-stack-agentic-en.pdf"
+      },
+      {
+        language: "ภาษาไทย",
+        href: "/documents/pichayapon-chaipanha-resume-full-stack-agentic-th.pdf"
+      }
+    ]
+  }
+];
+---
+
+<section id="resume" aria-labelledby="resume-title" class="section-container !py-8">
+  <h2 id="resume-title" class="text-bold mb-1 px-1 text-sm tracking-wide uppercase">
+    CV &amp; Resume
+  </h2>
+  <p class="mb-4 px-1 text-sm font-light text-zinc-500">
+    Download the full CV or choose a role-focused resume. Each is available in English and Thai.
+  </p>
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+    {
+      documents.map(({ title, description, files }) => (
+        <section class="rounded-lg border border-zinc-200 bg-white/80 p-4 shadow-sm">
+          <h3 class="text-bold">{title}</h3>
+          <p class="mt-1 min-h-10 text-sm text-zinc-500">{description}</p>
+          <ul class="mt-3 space-y-2">
+            {files.map(({ language, href }) => (
+              <li>
+                <a
+                  href={href}
+                  download
+                  class="flex min-h-11 items-center justify-between gap-3 rounded-md border border-zinc-200 px-3 py-2 text-sm font-medium text-zinc-700 transition-colors hover:border-zinc-400 hover:bg-zinc-50 focus-visible:ring-2 focus-visible:ring-zinc-700 focus-visible:ring-offset-2 focus-visible:outline-none"
+                >
+                  <span>{language}</span>
+                  <span aria-hidden="true" class="text-zinc-500">
+                    PDF ↓
+                  </span>
+                  <span class="sr-only">
+                    Download {title} in {language} (PDF)
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</section>
