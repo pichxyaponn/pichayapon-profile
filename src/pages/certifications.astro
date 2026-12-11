@@ -97,54 +97,52 @@ const fmtMonth = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "lon
           thumbnail to view the full certificate.
         </p>
         <div class="space-y-3">
-          {
-            certifications.map((cert) => (
-              <div class="fi gap-4 rounded-md border border-transparent p-3 transition-all duration-300 hover:border-zinc-200 hover:bg-zinc-100">
-                <a
-                  href={cert.fullImage}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="block shrink-0"
-                  aria-label={`View full certificate for ${cert.title}`}
-                >
-                  <Image
-                    src={cert.thumbnail}
-                    alt={`${cert.title} certificate from ${cert.issuer}`}
-                    width={320}
-                    layout="constrained"
-                    class="w-28 rounded border border-zinc-200 sm:w-40"
-                  />
-                </a>
-                <div class="flex-1 space-y-0.5">
-                  <h3 class="text-bold">{cert.title}</h3>
-                  <p class="text-sm text-zinc-500">
-                    {cert.issuerUrl ? (
-                      <a
-                        href={cert.issuerUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="link"
-                      >
-                        {cert.issuer}
-                      </a>
-                    ) : (
-                      cert.issuer
-                    )}
-                    {" · "}
-                    <time datetime={cert.issuedAt.toISOString().slice(0, 10)}>
-                      {fmtMonth.format(cert.issuedAt)}
-                    </time>
-                  </p>
-                  {cert.credentialId && (
-                    <p class="text-xs text-zinc-500">
-                      Credential ID:{" "}
-                      <code class="font-mono break-all text-zinc-700">{cert.credentialId}</code>
-                    </p>
+          {certifications.map((cert) => (
+            <div class="fi gap-4 rounded-md border border-transparent p-3 transition-all duration-300 hover:border-zinc-200 hover:bg-zinc-100">
+              <a
+                href={cert.fullImage}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="block shrink-0"
+                aria-label={`View full certificate for ${cert.title}`}
+              >
+                <Image
+                  src={cert.thumbnail}
+                  alt={`${cert.title} certificate from ${cert.issuer}`}
+                  width={320}
+                  layout="constrained"
+                  class="w-28 rounded border border-zinc-200 sm:w-40"
+                />
+              </a>
+              <div class="flex-1 space-y-0.5">
+                <h3 class="text-bold">{cert.title}</h3>
+                <p class="text-sm text-zinc-500">
+                  {cert.issuerUrl ? (
+                    <a
+                      href={cert.issuerUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link"
+                    >
+                      {cert.issuer}
+                    </a>
+                  ) : (
+                    cert.issuer
                   )}
-                </div>
+                  {" · "}
+                  <time datetime={cert.issuedAt.toISOString().slice(0, 10)}>
+                    {fmtMonth.format(cert.issuedAt)}
+                  </time>
+                </p>
+                {cert.credentialId && (
+                  <p class="text-xs text-zinc-500">
+                    Credential ID:{" "}
+                    <code class="font-mono break-all text-zinc-700">{cert.credentialId}</code>
+                  </p>
+                )}
               </div>
-            ))
-          }
+            </div>
+          ))}
         </div>
       </div>
     </section>

@@ -47,22 +47,18 @@ const capabilities = [
   <p class="mb-3 px-1 text-sm font-light text-zinc-500">
     Client work, so these are problem classes rather than links. The public projects are below.
   </p>
-  <div
-    class="space-y-1 rounded-lg border border-zinc-200 bg-white/80 p-3 shadow-sm backdrop-blur-sm transition-shadow duration-300 hover:shadow-lg"
-  >
-    {
-      capabilities.map((c) => (
-        <div class="rounded-md border border-transparent p-3 py-2 transition-all duration-300 hover:border-zinc-200 hover:bg-zinc-100">
-          <h3 class="text-bold">{c.title}</h3>
-          <p class="text-sm font-light text-zinc-600">{c.body}</p>
-          <div class="mt-1">
-            {c.tags.map((t) => (
-              <span class:list={["tech-badge", "inline-block", t.class]}>{t.label}</span>
-            ))}
-          </div>
+  <div class="space-y-1 rounded-lg border border-zinc-200 bg-white/80 p-3 shadow-sm backdrop-blur-sm transition-shadow duration-300 hover:shadow-lg">
+    {capabilities.map((c) => (
+      <div class="rounded-md border border-transparent p-3 py-2 transition-all duration-300 hover:border-zinc-200 hover:bg-zinc-100">
+        <h3 class="text-bold">{c.title}</h3>
+        <p class="text-sm font-light text-zinc-600">{c.body}</p>
+        <div class="mt-1">
+          {c.tags.map((t) => (
+            <span class:list={["tech-badge", "inline-block", t.class]}>{t.label}</span>
+          ))}
         </div>
-      ))
-    }
+      </div>
+    ))}
   </div>
   <p class="mt-2 px-1 text-sm font-light text-zinc-500">
     Most of this runs in private repositories under client agreements, so the public contribution

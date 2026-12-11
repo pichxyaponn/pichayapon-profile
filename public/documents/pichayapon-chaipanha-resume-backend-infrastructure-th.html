@@ -174,9 +174,7 @@
       <header class="header">
         <div class="header-main">
           <h1 class="name">พิชยพล ชัยปัญหา (Pichayapon Chaipanha)</h1>
-          <div class="role-title">
-            นักศึกษาฝึกงานสาย Backend &amp; Cloud Infrastructure Engineer
-          </div>
+          <div class="role-title">นักศึกษาฝึกงานสาย Backend &amp; Cloud Infrastructure Engineer</div>
           <div class="contact">
             064-134-9436 &middot;
             <a href="mailto:pichayaponchaipanha@gmail.com">pichayaponchaipanha@gmail.com</a>
@@ -193,10 +191,10 @@
         <h2 class="section-title">สรุปโปรไฟล์ (Summary)</h2>
         <p class="summary">
           นิสิตวิทยาการคอมพิวเตอร์ มก.ฉกส. (GPAX 3.77/4.00, 98 หน่วยกิต, แผนจบ 3.5 ปี)
-          เชี่ยวชาญการพัฒนาระบบหลังบ้านที่ใช้งานจริง ระบบการเงิน/Reconciliation
-          และโครงสร้างพื้นฐาน Linux/Cloud ด้วย Rust, TypeScript, PostgreSQL, Docker และ Cloudflare
-          รางวัลชนะเลิศ ENGiHack 2026 ผ่านการรับรอง MikroTik MTCNA และ AMD AI Academy
-          พร้อมฝึกงานช่วงปี 4 เทอมต้น (2027) ในกรุงเทพฯ, ขอนแก่น หรือ Remote (WFH)
+          เชี่ยวชาญการพัฒนาระบบหลังบ้านที่ใช้งานจริง ระบบการเงิน/Reconciliation และโครงสร้างพื้นฐาน Linux/Cloud
+          ด้วย Rust, TypeScript, PostgreSQL, Docker และ Cloudflare รางวัลชนะเลิศ ENGiHack 2026
+          ผ่านการรับรอง MikroTik MTCNA และ AMD AI Academy พร้อมฝึกงานช่วงปี 4 เทอมต้น (2027) ในกรุงเทพฯ,
+          ขอนแก่น หรือ Remote (WFH)
         </p>
       </section>
 
@@ -211,8 +209,8 @@
           </div>
           <div class="entry-sub">
             <span
-              >วท.บ. วิทยาการคอมพิวเตอร์ &mdash; ปี 3 เทอม 2 (แผนจบ 3.5 ปี &middot; พร้อมฝึกงาน ปี
-              4 เทอมต้น / 2027)</span
+              >วท.บ. วิทยาการคอมพิวเตอร์ &mdash; ปี 3 เทอม 2 (แผนจบ 3.5 ปี &middot; พร้อมฝึกงาน ปี 4
+              เทอมต้น / 2027)</span
             >
             <span class="entry-meta"
               ><strong>GPAX: 3.77 / 4.00</strong> &middot; สะสม 98 หน่วยกิต</span
@@ -240,28 +238,28 @@
           </div>
           <ul>
             <li>
-              <strong>Payment &amp; Payout Services (Rust):</strong> พัฒนาระบบ Payment &amp;
-              Payout Bridge ศูนย์กลางแบบ Multi-tenant ด้วย Rust (ntex, Diesel, PostgreSQL) รองรับ
+              <strong>Payment &amp; Payout Services (Rust):</strong> พัฒนาระบบ Payment &amp; Payout
+              Bridge ศูนย์กลางแบบ Multi-tenant ด้วย Rust (ntex, Diesel, PostgreSQL) รองรับ
               Idempotency, Request Signing, Callback Verification, Slip Deduplication, Global
               Order Namespace และระบบ Reconciliation อัตโนมัติเมื่อผู้ให้บริการปลายทาง Timeout
             </li>
             <li>
               <strong>Multi-Environment Production Delivery:</strong> บริหารการ Deploy ผ่าน Docker
-              Compose จาก Codebase เดียวไปยัง Production หลายสภาพแวดล้อมแบบแยกฐานข้อมูลและ Config
-              ภายใต้ Caddy/Nginx และ Cloudflare พร้อมระบบสำรองฐานข้อมูลอัตโนมัติก่อน Deploy,
-              Migration และ Rollback
+              Compose จาก Codebase เดียวไปยัง Production หลายสภาพแวดล้อมแบบแยกฐานข้อมูลและ Config ภายใต้
+              Caddy/Nginx และ Cloudflare พร้อมระบบสำรองฐานข้อมูลอัตโนมัติก่อน Deploy, Migration และ
+              Rollback
             </li>
             <li>
               <strong>Linux Hardening &amp; Fleet Observability:</strong>
-              ยกระดับความปลอดภัยเซิร์ฟเวอร์ Ubuntu (Key-only SSH, fail2ban, Cloudflare Origin
-              Firewall, TLS Lifecycle); พัฒนา Read-only Docker Metrics Proxy แบบ Least-Privilege
-              ผ่าน systemd Unix Socket (บล็อก exec/inspect/mutation), ศูนย์เก็บ Metric ด้วย Beszel
-              + Bun/Elysia + SQLite และแจ้งเตือนผ่าน Telegram พร้อมคู่มือแก้ไข
+              ยกระดับความปลอดภัยเซิร์ฟเวอร์ Ubuntu (Key-only SSH, fail2ban, Cloudflare Origin Firewall,
+              TLS Lifecycle); พัฒนา Read-only Docker Metrics Proxy แบบ Least-Privilege ผ่าน systemd
+              Unix Socket (บล็อก exec/inspect/mutation), ศูนย์เก็บ Metric ด้วย Beszel + Bun/Elysia +
+              SQLite และแจ้งเตือนผ่าน Telegram พร้อมคู่มือแก้ไข
             </li>
             <li>
               <strong>Incident Response &amp; Reliability:</strong> วิเคราะห์ Root Cause
-              และแก้ไขเหตุขัดข้องบนระบบจริง เช่น Connection-Pool Poisoning, Nginx File-Descriptor
-              เต็ม, Server Memory Leak, TLS หมดอายุ และการกู้คืน VPS
+              และแก้ไขเหตุขัดข้องบนระบบจริง เช่น Connection-Pool Poisoning, Nginx File-Descriptor เต็ม,
+              Server Memory Leak, TLS หมดอายุ และการกู้คืน VPS
             </li>
           </ul>
         </div>
@@ -279,12 +277,11 @@
           </div>
           <ul>
             <li>
-              <strong>สถาปัตยกรรม 3 ชั้น (Cloud-to-Edge):</strong> พัฒนา Control Plane ด้วย
-              TypeScript บน Cloudflare Workers, Pages และ D1 (Steam OpenID 2.0, คิวแข่ง
-              1v1&ndash;5v5, Map Veto, Admin Security Review Queue) เชื่อมต่อ
-              <strong>Local Server Agent (Rust)</strong> ผ่าน Outbound WebSocket (ไม่ต้องเปิดพอร์ต
-              RCON สาธารณะ) เพื่อคุม Game Server และเรียกสกัดหลักฐานจากไฟล์เดโมด้วย Python
-              (demoparser2)
+              <strong>สถาปัตยกรรม 3 ชั้น (Cloud-to-Edge):</strong> พัฒนา Control Plane ด้วย TypeScript
+              บน Cloudflare Workers, Pages และ D1 (Steam OpenID 2.0, คิวแข่ง 1v1&ndash;5v5, Map
+              Veto, Admin Security Review Queue) เชื่อมต่อ
+              <strong>Local Server Agent (Rust)</strong> ผ่าน Outbound WebSocket (ไม่ต้องเปิดพอร์ต RCON
+              สาธารณะ) เพื่อคุม Game Server และเรียกสกัดหลักฐานจากไฟล์เดโมด้วย Python (demoparser2)
             </li>
             <li>
               <strong>Hybrid ML Edge Inference:</strong> ฝึกโมเดลจัดอันดับใน Python (scikit-learn,
@@ -327,8 +324,8 @@
           </div>
           <ul>
             <li>
-              พัฒนาเว็บย่อลิงก์/PromptPay QR/GS1 บน Cloudflare Workers &amp; D1; สร้าง Python
-              Memory Hooks แบบไม่พึ่ง DB (62 ms median บน 321 notes); และปรับจูน
+              พัฒนาเว็บย่อลิงก์/PromptPay QR/GS1 บน Cloudflare Workers &amp; D1; สร้าง Python Memory
+              Hooks แบบไม่พึ่ง DB (62 ms median บน 321 notes); และปรับจูน
               <code>Qwen4-35B-A3B-Q6_K.gguf</code> ด้วย <strong>RustingStrata</strong> บน RTX 3060
               12GB (<strong>~60&ndash;80 tok/s decode</strong>,
               <strong>~500&ndash;700 tok/s prefill</strong>)
@@ -382,9 +379,9 @@
             และเครื่องตรวจวัดในพื้นที่
           </li>
           <li>
-            <strong>รางวัลชนะเลิศ &mdash; Capture the Flag (CTF) ชั้นปีที่ 1</strong>, CIS Cyber
-            Leader Boot Camp 2024 (มก.ฉกส. &times; สกมช. / NCSA, ธ.ค. 2024) &mdash; Reverse
-            Engineering, Network/Packet Analysis &amp; Kali Linux พร้อมนำเสนอวิธีแก้โจทย์บนเวที
+            <strong>รางวัลชนะเลิศ &mdash; Capture the Flag (CTF) ชั้นปีที่ 1</strong>, CIS Cyber Leader
+            Boot Camp 2024 (มก.ฉกส. &times; สกมช. / NCSA, ธ.ค. 2024) &mdash; Reverse Engineering,
+            Network/Packet Analysis &amp; Kali Linux พร้อมนำเสนอวิธีแก้โจทย์บนเวที
           </li>
           <li>
             <strong>MikroTik Certified Network Associate (MTCNA)</strong> &mdash; Credential ID:
