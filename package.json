@@ -12,21 +12,22 @@
     "test": "astro build && astro preview --background --host 127.0.0.1 && playwright test; astro preview stop",
     "serve:test": "astro build && astro preview --background --host 127.0.0.1",
     "icons": "node scripts/icons.mjs",
-    "lastmod": "node scripts/lastmod.mjs"
+    "lastmod": "node scripts/lastmod.mjs",
+    "deploy": "bun run lastmod && bun run build && bunx wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.3",
-    "@fontsource/sarabun": "^5.3.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.2.9",
-    "tailwindcss": "^4.3.3"
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/sarabun": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.0",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-    "@playwright/test": "^1.62.1",
-    "prettier": "^3.9.6",
-    "prettier-plugin-astro": "^0.14.1",
+    "@playwright/test": "^1.66.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "0.8.1"
   }
 }

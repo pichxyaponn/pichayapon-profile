@@ -39,12 +39,10 @@ const personLd = {
     <meta charset="UTF-8" />
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width" />
-    {
-      /* All three are needed. Browsers request /favicon.ico whether or not it is
+    {/* All three are needed. Browsers request /favicon.ico whether or not it is
         declared, and Safari, Google's favicon crawler and most bookmark tools
         ignore the SVG — declaring only the SVG is why the Astro logo kept
-        showing everywhere those look. Regenerate with `bun run icons`. */
-    }
+        showing everywhere those look. Regenerate with `bun run icons`. */}
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -86,17 +84,31 @@ const personLd = {
         />
       </a>
     </div>
-    <header
-      class="sticky top-0 z-50 border-b border-zinc-200/50 bg-zinc-900/5 py-3 backdrop-blur-lg"
-    >
-      <nav class="fi container mx-auto max-w-4xl justify-between px-4">
-        <a href="/" class="link font-medium"> pichxyaponn </a>
-        <div class="fi text-bold gap-6 text-sm">
-          <a href="/#about" class="link">About</a>
-          <a href="/#capabilities" class="link">Work</a>
-          <a href="/#projects" class="link">Projects</a>
-          <a href="/#me" class="link">Me</a>
-          <a href="/certifications/" class="link">Certs</a>
+    <header class="sticky top-0 z-50 border-b border-zinc-200/50 bg-zinc-900/5 py-3 backdrop-blur-lg">
+      <nav class="fi container mx-auto max-w-4xl flex-wrap justify-between gap-y-2 px-4">
+        <a href="/" class="link font-medium">
+          {" "}
+          pichxyaponn{" "}
+        </a>
+        <div class="fi text-bold max-w-full flex-wrap justify-end gap-x-4 gap-y-1 text-sm">
+          <a href="/#about" class="link">
+            About
+          </a>
+          <a href="/#capabilities" class="link">
+            Work
+          </a>
+          <a href="/#projects" class="link">
+            Projects
+          </a>
+          <a href="/#me" class="link">
+            Me
+          </a>
+          <a href="/resume/" class="link">
+            Resume
+          </a>
+          <a href="/certifications/" class="link">
+            Certs
+          </a>
         </div>
       </nav>
     </header>
