@@ -13,7 +13,10 @@
     "serve:test": "astro build && astro preview --background --host 127.0.0.1",
     "icons": "node scripts/icons.mjs",
     "lastmod": "node scripts/lastmod.mjs",
-    "deploy": "bun run lastmod && bun run build && bunx wrangler deploy"
+    "deploy": "bun run lastmod && bun run build && wrangler deploy"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
@@ -28,6 +31,7 @@
     "@playwright/test": "^1.66.0",
     "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
-    "prettier-plugin-tailwindcss": "0.8.1"
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "wrangler": "^4.173.1"
   }
 }
